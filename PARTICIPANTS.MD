@@ -531,7 +531,6 @@
 | IamCrypto | Yevhen Barbarchuk ||
 | iBasis | Nicola Tamma ||
 | iBasis | Ron Bonnici ||
-| IBM | Jason Hunt ||
 | IBM | Leandro Sosa ||
 | IBM | Pablo Kahale ||
 | IBM | Yusuf Mirza ||
