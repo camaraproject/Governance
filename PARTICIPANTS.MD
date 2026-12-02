@@ -37,6 +37,7 @@
 | Aduna | Joakim Uddenfeldt ||
 | Aduna | Patrick Jestin ||
 | Aduna | Vikas Singhal ||
+| Aduna | Yiping Ye ||
 | Aegis Mobile | Don Holloway ||
 | Agriyields | Brian Lwetutte ||
 | Airtel India | Hrushikesh Reddy Yelampalli ||
