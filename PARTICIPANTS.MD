@@ -1334,6 +1334,7 @@
 |  | A963384 ||
 |  | Abdulkareem Al-Zahrani ||
 |  | Ahmed Mohammed ||
+|  | Aiviso Vaed ||
 |  | Ajrin Markovic ||
 |  | Akell Wal ||
 |  | Akintun Desemiu ||
@@ -1354,10 +1355,12 @@
 |  | Henry Yang ||
 |  | Hez Hye ||
 |  | Jaapie Krekel ||
+
 |  | Jonas ||
 |  | Juan Her ||
 |  | Juanito Excutia ||
 |  | Kshahabrnd ||
+|  | Li Yun-yin (Leon Tyndale) ||
 |  | Lokinder ||
 |  | M. Castrillo ||
 |  | Madhank ||
