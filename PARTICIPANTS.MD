@@ -930,6 +930,7 @@
 | Salesforce | Douglas Vieira e Silva ||
 | SambaNova Systems | Abhi Ingle ||
 | Samsung | Seonyoung Park (Shannon) ||
+| SAP | Mohamed Kahlid ||
 | Scenera | Andrew Wajs ||
 | Scenera | Chien Lim ||
 | Scenera | David D. Lee ||
