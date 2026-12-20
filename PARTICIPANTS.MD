@@ -257,7 +257,6 @@
 | Comtech | Jamie Hart ||
 | Comviva | Aishwarya Abhijit Javkhedkar ||
 | Comviva | Anindita Raychoudhuri ||
-| Comviva | Ayush Agarwal ||
 | Comviva | Ravi Shankar ||
 | Comviva | Ravindranath Mopparthy ||
 | Comviva | Veerat Kulkarni ||
