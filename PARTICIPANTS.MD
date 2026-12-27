@@ -1182,6 +1182,7 @@
 | Universidade Federal de Campina Grande | João Arthur Brunet Monteiro ||
 | Universidade Federal de Campina Grande | Raniel Miranda Dourado ||
 | Universidade Federal de Campina Grande | Victor de Sousa Veríssimo ||
+| Universitade de Aveiro | Pedro Valente ||
 | Universitade de Aveiro | Sousa Bento ||
 | University of Colorado Boulder | Jason K. Schnitzer ||
 | University of Iran Science and Technology | Atefe Naderi ||
