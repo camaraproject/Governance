@@ -937,6 +937,7 @@
 | Segron | Florian Leeder ||
 | Sekura Mobile Intelligence | Gautam Hazari ||
 | Seoul National University | Kiho Lee ||
+| Sevnlabs.ai | Sergio Hermosillo ||
 | SFR | Aziz Abouchi ||
 | SFR | Pierre Coutenceau ||
 | Shabodi | Ankit Kumar ||
